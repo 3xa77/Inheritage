@@ -1,0 +1,8 @@
+C:\Users\amikom\source\repos\OOP2_Inheritage\OOP2_Inheritage\bin\Debug\OOP2_Inheritage.exe.config
+C:\Users\amikom\source\repos\OOP2_Inheritage\OOP2_Inheritage\bin\Debug\OOP2_Inheritage.exe
+C:\Users\amikom\source\repos\OOP2_Inheritage\OOP2_Inheritage\bin\Debug\OOP2_Inheritage.pdb
+C:\Users\amikom\source\repos\OOP2_Inheritage\OOP2_Inheritage\obj\Debug\OOP2_Inheritage.csproj.AssemblyReference.cache
+C:\Users\amikom\source\repos\OOP2_Inheritage\OOP2_Inheritage\obj\Debug\OOP2_Inheritage.csproj.SuggestedBindingRedirects.cache
+C:\Users\amikom\source\repos\OOP2_Inheritage\OOP2_Inheritage\obj\Debug\OOP2_Inheritage.csproj.CoreCompileInputs.cache
+C:\Users\amikom\source\repos\OOP2_Inheritage\OOP2_Inheritage\obj\Debug\OOP2_Inheritage.exe
+C:\Users\amikom\source\repos\OOP2_Inheritage\OOP2_Inheritage\obj\Debug\OOP2_Inheritage.pdb
